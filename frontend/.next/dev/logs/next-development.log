@@ -1,0 +1,87 @@
+[00:00:01.219] Server  LOG      ✓ Ready in 880ms
+[00:00:07.992] Server  LOG      ○ Compiling / ...
+[00:00:13.598] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:33.622] Server  LOG      ✓ Compiled in 636ms
+[00:01:44.279] Server  LOG      ✓ Compiled in 226ms
+[00:02:01.652] Server  LOG      ✓ Compiled in 70ms
+[00:02:46.793] Server  LOG      ✓ Compiled in 68ms
+[00:02:52.917] Server  LOG      ✓ Compiled in 59ms
+[00:02:53.571] Server  LOG      ✓ Compiled in 76ms
+[00:02:56.786] Server  LOG      ✓ Compiled in 28ms
+[00:02:57.407] Server  LOG      ✓ Compiled in 46ms
+[00:03:27.539] Server  LOG      ✓ Compiled in 32ms
+[00:04:05.527] Server  LOG      ✓ Compiled in 37ms
+[00:04:54.537] Server  LOG      ✓ Compiled in 35ms
+[00:05:31.180] Server  LOG      ✓ Compiled in 164ms
+[00:06:07.808] Server  LOG      ✓ Compiled in 39ms
+[00:06:14.891] Server  LOG      ✓ Compiled in 29ms
+[00:07:13.612] Server  LOG      ✓ Compiled in 40ms
+[00:07:19.724] Server  LOG      ✓ Compiled in 61ms
+[00:07:48.972] Server  LOG      ✓ Compiled in 23ms
+[00:08:37.601] Server  LOG      ✓ Compiled in 23ms
+[00:10:07.147] Server  LOG      ✓ Compiled in 26ms
+[00:10:31.024] Server  LOG      ✓ Compiled in 32ms
+[00:10:41.738] Server  LOG      ✓ Compiled in 33ms
+[00:10:44.953] Server  LOG      ✓ Compiled in 24ms
+[00:10:54.782] Server  LOG      ✓ Compiled in 30ms
+[00:10:57.125] Server  LOG      ✓ Compiled in 37ms
+[00:10:59.889] Server  LOG      ✓ Compiled in 147ms
+[00:11:01.043] Browser ERROR   ./LB-projects/Test-Task/Todo-list-update/lib/auth.ts:47:3
+Parsing ecmascript source code failed
+  45 |   },
+  46 |
+> 47 |   \setToken: (token: string): void => {
+     |   ^
+  48 |     localStorage.setItem('auth_token', token);
+  49 |     api.defaults.headers.common['Authorization'] = `Bearer ${token}`;
+  50 |   },
+
+Expected unicode escape
+
+Import traces:
+  Client Component Browser:
+    ./LB-projects/Test-Task/Todo-list-update/lib/auth.ts [Client Component Browser]
+    ./LB-projects/Test-Task/Todo-list-update/app/page.tsx [Client Component Browser]
+    ./LB-projects/Test-Task/Todo-list-update/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./LB-projects/Test-Task/Todo-list-update/lib/auth.ts [Client Component SSR]
+    ./LB-projects/Test-Task/Todo-list-update/app/page.tsx [Client Component SSR]
+    ./LB-projects/Test-Task/Todo-list-update/app/page.tsx [Server Component]
+[00:11:01.043] Browser ERROR   ./LB-projects/Test-Task/Todo-list-update/lib/auth.ts:47:3
+Parsing ecmascript source code failed
+  45 |   },
+  46 |
+> 47 |   \setToken: (token: string): void => {
+     |   ^
+  48 |     localStorage.setItem('auth_token', token);
+  49 |     api.defaults.headers.common['Authorization'] = `Bearer ${token}`;
+  50 |   },
+
+Expected unicode escape
+
+Import traces:
+  Client Component Browser:
+    ./LB-projects/Test-Task/Todo-list-update/lib/auth.ts [Client Component Browser]
+    ./LB-projects/Test-Task/Todo-list-update/app/page.tsx [Client Component Browser]
+    ./LB-projects/Test-Task/Todo-list-update/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./LB-projects/Test-Task/Todo-list-update/lib/auth.ts [Client Component SSR]
+    ./LB-projects/Test-Task/Todo-list-update/app/page.tsx [Client Component SSR]
+    ./LB-projects/Test-Task/Todo-list-update/app/page.tsx [Server Component]
+[00:11:03.860] Server  LOG      ✓ Compiled in 22ms
+[00:11:07.883] Server  LOG      ✓ Compiled in 31ms
+[00:11:10.441] Server  LOG      ✓ Compiled in 24ms
+[00:11:41.450] Server  LOG      ✓ Compiled in 69ms
+[00:13:13.999] Server  LOG      ✓ Compiled in 52ms
+[00:13:52.062] Server  LOG      ✓ Compiled in 32ms
+[00:14:14.911] Server  LOG      ✓ Compiled in 28ms
+[00:21:23.660] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:34.182] Server  LOG      ✓ Compiled in 24ms
+[00:23:32.973] Server  LOG      ✓ Compiled in 29ms
+[00:23:39.941] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:52.088] Server  LOG      ✓ Compiled in 26ms
+[00:24:29.098] Server  LOG      ✓ Compiled in 32ms
+[00:26:02.014] Server  LOG      ✓ Compiled in 57ms
+[00:26:20.264] Server  LOG      ✓ Compiled in 67ms
